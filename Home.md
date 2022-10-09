@@ -17,9 +17,9 @@ const changeInput =(e) =>{
 }
  return(
    <div className="App">
-   <h1 id="text">Type a number between 1 and 10</h1>
-   <input id="input" onChange={(e)=>changeInput(e)}/>
-   <p id="name">{name}</p>
+   <h1>Type a number between 1 and 10</h1>
+   <input onChange={(e)=>changeInput(e)}/>
+   <p>{name}</p>
    </div> 
    );
 }
