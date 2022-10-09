@@ -11,7 +11,7 @@ const App=()=>{
         setName(data.name)
        })
       },[id])
-  comst changeInput =(e) =>{
+  const changeInput =(e) =>{
    setId(e.target.value)
 }
 
